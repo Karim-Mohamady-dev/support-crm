@@ -1,1 +1,346 @@
-{"actions":{"cancel":"Cancel","reset":"Reset demo data"},"agents":{"assigned":"Assigned","avgResponse":"Avg response","csat":"CSAT","noRatings":"No ratings yet","resolved":"Resolved","subtitle":"Live figures computed from the ticket queue","title":"Agent performance"},"app":{"name":"Resolve","tagline":"Support CRM Dashboard"},"channel":{"chat":"Chat","email":"Email","phone":"Phone"},"csat":{"avgRating":"Average rating","breakdown":"Rating breakdown","noRatings":"No ratings yet","satisfied":"satisfied","subtitle":"Share of resolved tickets rated 4 or 5 stars","title":"Customer satisfaction"},"detail":{"close":"Close","conversation":"Conversation","lastResponse":"Last response","noTicket":"Select a ticket from the queue to see its full conversation.","replyPlaceholder":"Write your reply to the customer…","resolveOnReply":"Resolve this ticket with this reply","sendReply":"Send reply","sent":"Reply sent.","title":"Ticket detail","you":"You (Support)"},"filters":{"all":"All","channel":"Channel","clear":"Clear filters","priority":"Priority","results":"tickets","searchPlaceholder":"Search by subject or customer…","status":"Status","title":"Filters"},"footer":{"demo":"Demo data — all customers, agents, tickets and figures are fictional sample data.","madeWith":"Built with React, TypeScript, Vite and Tailwind CSS."},"form":{"channelLabel":"Channel","customerLabel":"Customer name","customerPlaceholder":"e.g. Laila Mostafa","errorMessage":"Please add a short message describing the issue.","errorRequired":"Please fill in all required fields.","messageLabel":"Message","messagePlaceholder":"Describe the issue…","priorityLabel":"Priority","subjectLabel":"Subject","subjectPlaceholder":"e.g. Cannot access my account","submit":"Create ticket","subtitle":"Adds a real ticket to the queue with its own SLA deadline","success":"Ticket created and added to the queue.","title":"New ticket"},"header":{"dateLabel":"Demo day: 27 November 2026","subtitle":"Every ticket, reply and rating updates the live figures below","title":"Support desk"},"priority":{"high":"High","low":"Low","medium":"Medium","urgent":"Urgent"},"queue":{"advance":"Advance","assign":"Assign","assignedTo":"Assigned to","atRisk":"SLA at risk","breached":"SLA breached","created":"Created","empty":"No tickets match these filters.","reopen":"Reopen","resolve":"Resolve","slaDue":"SLA due","slaOk":"Within SLA","statusLabel":"Status","subtitle":"Click a ticket to open its conversation","title":"Ticket queue","unassigned":"Unassigned"},"stats":{"avgResponse":"Avg first response","avgResponseSub":"Across tickets with a first reply","breached":"SLA breaches","breachedSub":"Open tickets past their SLA deadline","csat":"CSAT","csatSub":"Satisfied share of rated tickets","inProgress":"In progress","inProgressSub":"Being worked on right now","min":"min","of":"of","open":"Open tickets","openSub":"Waiting in the queue","resolved":"Resolved","resolvedSub":"Closed with a customer rating","total":"Total tickets"},"status":{"inProgress":"In progress","open":"Open","resolved":"Resolved"}}
+{
+  "meta": {
+    "title": "Resolve — The support desk that closes tickets, not tabs",
+    "description": "Resolve puts every channel in one queue, scores each ticket against its SLA, and shows the team which conversations are about to go cold before they do."
+  },
+  "nav": {
+    "links": [
+      "Product",
+      "Numbers",
+      "Pricing"
+    ],
+    "cta": "Open the desk",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Support desk · v4.2",
+    "title": "Every channel in one queue. Nothing goes cold.",
+    "subtitle": "Resolve collects email, WhatsApp, chat and Instagram into a single timeline per customer, scores each thread against its SLA, and hands the next ticket to the agent who can actually close it.",
+    "cta": "Start a free desk",
+    "secondary": "See the queue",
+    "note": "21-day trial · 5 seats free · no card",
+    "panel": {
+      "title": "Queue · Thursday 14:20",
+      "kpis": [
+        {
+          "label": "Open",
+          "value": "148",
+          "delta": "12 today"
+        },
+        {
+          "label": "First reply",
+          "value": "4m 12s",
+          "delta": "38s faster"
+        },
+        {
+          "label": "CSAT",
+          "value": "4.7",
+          "delta": "+0.2"
+        }
+      ],
+      "chartTitle": "Tickets closed per hour",
+      "bars": [
+        38,
+        52,
+        44,
+        61,
+        72,
+        58,
+        66,
+        81,
+        74,
+        88,
+        79,
+        92
+      ],
+      "colName": "Customer",
+      "colOwner": "Agent",
+      "colStatus": "Status",
+      "colValue": "SLA",
+      "rows": [
+        {
+          "name": "Nour El-Din",
+          "owner": "Hala",
+          "status": "Breach",
+          "tone": "warn",
+          "value": "−12m"
+        },
+        {
+          "name": "Bassem Traders",
+          "owner": "Omar",
+          "status": "On track",
+          "tone": "good",
+          "value": "1h 40m"
+        },
+        {
+          "name": "Mariam Adel",
+          "owner": "Sara",
+          "status": "Waiting",
+          "tone": "mute",
+          "value": "3h 05m"
+        },
+        {
+          "name": "Delta Logistics",
+          "owner": "Omar",
+          "status": "On track",
+          "tone": "good",
+          "value": "2h 18m"
+        }
+      ]
+    }
+  },
+  "kpis": {
+    "items": [
+      {
+        "value": "148",
+        "label": "tickets open across 4 channels",
+        "delta": "−23 vs. last week"
+      },
+      {
+        "value": "4m 12s",
+        "label": "median first reply",
+        "delta": "target 6m"
+      },
+      {
+        "value": "92%",
+        "label": "SLA hit rate this month",
+        "delta": "+4 pts"
+      },
+      {
+        "value": "1.9",
+        "label": "replies to close a thread",
+        "delta": "−0.6"
+      }
+    ]
+  },
+  "tabs": {
+    "eyebrow": "What the desk does",
+    "title": "Three screens the team actually lives in",
+    "items": [
+      {
+        "label": "The queue",
+        "title": "One queue, ordered by who is about to miss",
+        "body": "Resolve sorts by SLA pressure, not by arrival time, so the thread with eleven minutes left sits above the one that came in an hour ago.",
+        "bullets": [
+          "Breach risk first",
+          "Merge duplicates in one click",
+          "Assign by skill and language"
+        ]
+      },
+      {
+        "label": "The thread",
+        "title": "Every message from that customer, in one place",
+        "body": "Email, WhatsApp, live chat and Instagram appear on a single timeline with the order details and past refunds beside it, so an agent never asks a question the customer already answered.",
+        "bullets": [
+          "Full channel history",
+          "Order and refund context",
+          "Notes the customer never sees"
+        ]
+      },
+      {
+        "label": "The report",
+        "title": "Numbers a manager can defend on Monday",
+        "body": "First reply, resolution time, reopen rate and CSAT per agent and per channel, exported to the finance sheet without a manual copy.",
+        "bullets": [
+          "Per-agent and per-channel",
+          "Reopen and escalation rates",
+          "Scheduled CSV export"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Built for the edges",
+    "title": "The parts that break in a busy week",
+    "intro": "A support tool is only as good as its worst Tuesday. These six are the ones teams tell us they cannot live without after a month.",
+    "items": [
+      {
+        "title": "SLA clocks that pause",
+        "body": "The timer stops while you wait on the customer, so a slow reply from their side never counts against the agent."
+      },
+      {
+        "title": "Arabic and English threads",
+        "body": "Both languages in one queue, with the desk detecting the language and routing to an agent who speaks it."
+      },
+      {
+        "title": "Merge without losing history",
+        "body": "Two tickets from the same person become one thread, and both sets of messages stay in order."
+      },
+      {
+        "title": "Canned replies with variables",
+        "body": "Order number, delivery date and refund amount fill from the customer record, not from memory."
+      },
+      {
+        "title": "Escalate to a real person",
+        "body": "One click moves a thread to a manager with the last five messages attached as context."
+      },
+      {
+        "title": "Works on the phone",
+        "body": "Agents answer from the app in the metro, and the queue keeps its SLA order on a 6-inch screen."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "In a real desk",
+    "title": "A four-person team handling 900 tickets a week",
+    "body": "Bahga, a Cairo home-goods store, moved from a shared inbox to Resolve in March. The team of four now closes 900 tickets a week with a first reply under five minutes and a CSAT of 4.7.",
+    "bullets": [
+      "Same headcount as last year",
+      "Refund errors down 61%",
+      "WhatsApp in the same queue as email"
+    ],
+    "photoAlt": "Support agents working at a shared desk with headsets",
+    "caption": "Bahga's support desk, Cairo, March 2026"
+  },
+  "integrations": {
+    "title": "Connects to what you already run",
+    "items": [
+      "WhatsApp Business",
+      "Gmail",
+      "Outlook",
+      "Shopify",
+      "Salla",
+      "Zid",
+      "Stripe",
+      "Slack"
+    ]
+  },
+  "proof": {
+    "quote": "We stopped losing the WhatsApp messages. That alone paid for the year.",
+    "attribution": "Hala Fathy",
+    "role": "Support lead, Bahga"
+  },
+  "plans": {
+    "eyebrow": "Pricing",
+    "title": "Priced per agent, not per ticket",
+    "intro": "Every plan includes all channels, SLA clocks and Arabic support for the team.",
+    "badge": "Most teams",
+    "items": [
+      {
+        "name": "Desk",
+        "price": "$19",
+        "period": "/agent/mo",
+        "blurb": "For a small team that answers from one inbox today.",
+        "features": [
+          "3 channels",
+          "SLA clocks",
+          "Email support"
+        ],
+        "cta": "Start free",
+        "featured": false
+      },
+      {
+        "name": "Team",
+        "price": "$39",
+        "period": "/agent/mo",
+        "blurb": "For a desk with shifts, skills and a manager on call.",
+        "features": [
+          "All channels",
+          "Skill routing",
+          "Reports and exports"
+        ],
+        "cta": "Start free",
+        "featured": true
+      },
+      {
+        "name": "Scale",
+        "price": "$69",
+        "period": "/agent/mo",
+        "blurb": "For multi-store operations with their own SLAs.",
+        "features": [
+          "Custom SLA policies",
+          "API and webhooks",
+          "Named support engineer"
+        ],
+        "cta": "Talk to us",
+        "featured": false
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions",
+    "title": "Before you move your inbox",
+    "items": [
+      {
+        "q": "Can we import our old threads?",
+        "a": "Yes. Point Resolve at a Gmail or Outlook mailbox and it imports the last 12 months with attachments, keeping the customer timeline intact."
+      },
+      {
+        "q": "What happens at 2am?",
+        "a": "The queue keeps its SLA order and the on-call agent gets a phone alert only for threads that would breach before the morning shift."
+      },
+      {
+        "q": "Do you support Arabic right to left?",
+        "a": "The whole desk is RTL-native, including the composer, the canned replies and the reports, not just the customer-facing side."
+      },
+      {
+        "q": "Can agents see each other's threads?",
+        "a": "Only when you allow it. By default an agent sees their own queue plus anything assigned to them, and a manager sees everything."
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Start",
+    "title": "Move your first channel this week",
+    "body": "Connect one mailbox or WhatsApp number, import the last 12 months, and run the queue next to your old inbox for a week before you switch.",
+    "bullets": [
+      "21 days, no card",
+      "Import in about 20 minutes",
+      "Arabic support included"
+    ],
+    "note": "Onboarding call included on every plan."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Work email",
+    "message": "How many tickets a week?",
+    "namePlaceholder": "Hala Fathy",
+    "emailPlaceholder": "you@company.com",
+    "messagePlaceholder": "About 900 across email and WhatsApp…",
+    "submit": "Open a free desk",
+    "success": "Desk created. Check your inbox for the sign-in link.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Resolve is a support desk for teams that answer in Arabic and English, on every channel their customers already use.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          "Queue",
+          "Reports",
+          "Channels"
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          "About",
+          "Customers",
+          "Careers"
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          "Docs",
+          "API",
+          "Status"
+        ]
+      }
+    ],
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "top": "Top",
+    "copyright": "© 2026 Resolve Software, Cairo",
+    "cookieText": "Local storage only: your language and this banner. No analytics, no advertising pixels.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page stores two values in your browser: the language you chose and whether you dismissed this notice. Both stay on your device in localStorage and are never transmitted.\n\nNo analytics, advertising or third-party tracking scripts run on this page. The form is a demonstration: what you type stays in the page and is discarded on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site rather than fetched from a third party.",
+    "termsBody": "This is a design demo for a support desk product. Nothing on the page creates an account, sends a message or charges money, and the queue shown is sample data.\n\nPrices, customer names and ticket numbers are illustrative and do not describe a real service.\n\nThe interface and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  }
+}
